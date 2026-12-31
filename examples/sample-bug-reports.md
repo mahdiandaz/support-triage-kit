@@ -57,7 +57,7 @@ L1 agents can still generate and download the invoice PDF through the internal b
 - **Priority:** P3
 - **Reported volume:** 3 tickets this week (most customers figure it out on retry; 1 escalated for validation fix)
 - **Sample support tickets:** `TCK-1018`
-- **Affected environment:** Customer Web Portal — **Zahlungsdaten ändern** (`/portal/settings/payment`), all desktop/mobile browsers
+- **Affected environment:** Customer Web Portal, **Zahlungsdaten ändern** (`/portal/settings/payment`), all desktop/mobile browsers
 - **Account / reference:** Reproduced on staging test account `usr_test_02` at `2026-03-18 15:10 CET`
 
 ### Steps to Reproduce
