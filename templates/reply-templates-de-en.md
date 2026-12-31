@@ -6,7 +6,7 @@ Short reference replies for the four most common ticket types in first-level sup
 
 - Replace all bracketed placeholders (`[Name]`, `[BUG-ID]`, `[Datum]`, etc.) before sending.
 - Reply in the language the customer used.
-- Keep only the lines that fit the case — if there is no workaround yet, delete the workaround sentence rather than leaving vague filler.
+- Keep only the lines that fit the case. If there is no workaround yet, delete the workaround sentence rather than leaving vague filler.
 - For German tickets, stick to polite *Sie* unless company policy explicitly uses *Du*.
 
 ---
@@ -49,7 +49,7 @@ In most cases, this happens when a password reset link has expired (links are va
 If you still cannot sign in after that, please reply with the exact error message (or a quick screenshot) along with your device and browser version so I can investigate right away.
 
 Best regards,  
-[First Name] — Customer Support
+[First Name], Customer Support
 
 ---
 
@@ -93,7 +93,7 @@ Starting next month, your invoice will show the regular monthly amount of EUR `[
 Please let me know if anything on the breakdown still looks unclear.
 
 Best regards,  
-[First Name] — Customer Support
+[First Name], Customer Support
 
 ---
 
@@ -101,7 +101,7 @@ Best regards,
 
 ### Deutsch
 
-**Betreff:** Update zu Ihrer Meldung — wir arbeiten an der Behebung (`[BUG-ID]`)
+**Betreff:** Update zu Ihrer Meldung: Wir arbeiten an der Behebung (`[BUG-ID]`)
 
 Guten Tag [Frau/Herr Nachname],
 
@@ -116,7 +116,7 @@ Viele Grüße
 
 ### English
 
-**Subject:** Update on your report — passed to our engineering team (`[BUG-ID]`)
+**Subject:** Update on your report: passed to our engineering team (`[BUG-ID]`)
 
 Hi [First Name],
 
@@ -127,7 +127,7 @@ So you are not stuck while they work on a fix: `[concrete workaround, e.g., I ex
 I will keep your ticket linked to the bug report and let you know once the fix is live.
 
 Best regards,  
-[First Name] — Customer Support
+[First Name], Customer Support
 
 ---
 
@@ -143,7 +143,7 @@ vielen Dank, dass Sie sich die Zeit genommen haben, uns diesen Vorschlag zu schi
 
 Aktuell lässt sich `[gewünschte Funktion, z. B. ein Sammel-Export aller Jahresrechnungen als ZIP-Datei]` im Portal leider noch nicht direkt ausführen. Ich habe Ihren Anwendungsfall aber in unserer wöchentlichen Produkt-Übersicht dokumentiert, damit das Produktteam sieht, wo im Alltag noch unnötige Klicks entstehen.
 
-Ein festes Datum für eine Umsetzung kann ich Ihnen im Support nicht versprechen — falls Sie die Unterlagen für das laufende Jahr aber jetzt gesammelt benötigen, stelle ich Ihnen die Dateien gerne kurz manuell zusammen. Geben Sie mir einfach Bescheid.
+Ein festes Datum für eine Umsetzung kann ich Ihnen im Support nicht versprechen. Falls Sie die Unterlagen für das laufende Jahr aber jetzt gesammelt benötigen, stelle ich Ihnen die Dateien gerne kurz manuell zusammen. Geben Sie mir einfach Bescheid.
 
 Viele Grüße  
 [Vorname] vom Support-Team
@@ -158,7 +158,7 @@ Thanks for taking the time to share this suggestion.
 
 Right now, the portal does not support `[requested feature, e.g., downloading all annual invoices in a single ZIP archive]`. I have logged your use case in our weekly product feedback summary so the product team sees how often this comes up in day-to-day usage.
 
-I cannot promise a specific release timeline from support, so I want to be upfront about that — however, if you need all invoices for the current year right away, just reply here and I will gladly export and send them to you manually.
+I cannot promise a specific release timeline from support, so I want to be upfront about that. If you need all invoices for the current year right away, just reply here and I will gladly export and send them to you manually.
 
 Best regards,  
-[First Name] — Customer Support
+[First Name], Customer Support
